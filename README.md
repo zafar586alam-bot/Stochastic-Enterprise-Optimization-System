@@ -429,4 +429,3 @@ The ultimate objective is to build a research-oriented decision support system t
 **Project:** Stochastic Enterprise Decision & Resource Optimization System  
 **Repository:** [GitHub](https://github.com/zafar586alam-bot/Stochastic-Enterprise-Optimization-System)  
 **Status:** Research and development
- 
