@@ -1,0 +1,45 @@
+# Stochastic Enterprise Decision & Resource Optimization System Configuration
+seed: 42
+log_level: INFO
+
+enterprise:
+  n_products: 5
+  n_warehouses: 3
+  n_suppliers: 4
+  n_markets: 4
+  n_history_days: 365
+  horizon_days: 14
+  total_budget: 180000.0
+  service_level_target: 0.95
+  emergency_cost_multiplier: 1.65
+  disposal_cost_fraction: 0.20
+
+forecasting:
+  context_length: 28
+  forecast_horizon: 14
+  train_ratio: 0.70
+  val_ratio: 0.15
+  quantiles: [0.05, 0.25, 0.50, 0.75, 0.95]
+  dl_epochs: 35
+  dl_batch_size: 32
+  dl_lr: 0.001
+  dl_hidden_size: 48
+  ensemble_size: 5
+
+scenarios:
+  default_n_scenarios: 200
+  benchmark_scenario_counts: [50, 100, 250, 500]
+  disruption_prob: 0.10
+  spike_prob: 0.08
+  spike_multiplier: 1.55
+  cvae_latent_dim: 8
+  cvae_epochs: 40
+
+optimization:
+  cvar_alpha: 0.95
+  cvar_lambda: 0.50
+  chance_epsilon: 0.05
+  robust_gamma: 1.5
+  dro_radius: 0.15
+  solver_name: highs
+  time_limit_seconds: 60.0

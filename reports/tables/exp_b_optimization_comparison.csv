@@ -1,0 +1,9 @@
+policy,status,is_feasible,in_sample_expected_cost,oos_expected_cost,oos_std_cost,oos_var_95,oos_cvar_95,oos_worst_case_cost,oos_fill_rate_pct,oos_stockout_rate_pct,oos_unmet_demand,budget_utilization_pct,solve_time_sec
+Deterministic (ARIMA),optimal,True,14024.56,58583.23,24179.52,93413.82,95167.59,98843.81,90.29,100.0,318.06,3.58,0.0161
+Deterministic (DL),optimal,True,14349.5,53626.36,24031.01,88331.32,90111.85,93757.1,91.7,99.0,274.22,3.7,0.0128
+Stochastic_EV (ARIMA),optimal,True,22645.99,43255.13,21065.14,74906.51,76731.78,80259.86,93.96,95.0,201.92,3.94,1.7796
+Stochastic_EV (DL),optimal,True,22783.37,40197.58,20323.88,71269.87,73087.58,76595.84,94.81,87.0,174.83,4.02,1.8154
+CVaR_95 (DL),optimal,True,31130.13,27086.59,2596.49,31201.97,32059.64,34444.01,99.82,31.0,6.15,5.19,2.7324
+ChanceConstrained (eps=0.05),optimal,True,22783.37,40197.58,20323.88,71269.87,73087.58,76595.84,94.81,87.0,174.83,4.02,2.5299
+Robust (Gamma=1.5),optimal,True,19843.71,28905.71,10188.27,47228.9,49145.13,52094.5,97.84,51.5,74.24,4.51,0.0127
+DRO (rho=0.15),optimal,True,23496.38,34293.28,16729.64,61362.79,63073.76,66462.51,96.2,68.0,129.27,4.22,2.1905

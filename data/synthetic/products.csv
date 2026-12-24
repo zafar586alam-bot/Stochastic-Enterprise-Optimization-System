@@ -1,0 +1,6 @@
+product_id,product_name,base_unit_cost,selling_price,holding_cost_per_unit,shortage_penalty_per_unit,disposal_cost_per_unit,unit_volume,base_daily_demand
+P1,Industrial Sensor,69.86,152.76,2.87,100.34,13.97,2.02,34.7
+P2,Control Valve,47.4,98.05,2.74,77.39,9.48,1.21,48.3
+P3,Power Module,75.53,157.28,3.72,101.08,15.11,2.44,27.2
+P4,Thermal Unit,64.72,111.35,3.54,116.27,12.94,2.29,32.7
+P5,Actuator Assembly,24.31,46.13,1.05,40.82,4.86,2.06,59.2

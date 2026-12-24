@@ -1,0 +1,7 @@
+{
+  "total_runtime_sec": 166.73,
+  "seed": 42,
+  "horizon_days": 14,
+  "n_scenarios_default": 200,
+  "n_test_scenarios": 200
+}

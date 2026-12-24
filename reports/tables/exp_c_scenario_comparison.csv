@@ -1,0 +1,6 @@
+method,n_scenarios,mean_rel_error,std_ratio,corr_frobenius_error,mean_ks_statistic,tail_q95_ratio,generation_time_sec
+independent,200,0.1336,0.8413,3.3771,0.2397,0.8352,0.007
+correlated,200,0.1047,0.9282,0.299,0.2003,0.8795,0.0076
+copula,200,0.1227,0.868,0.2673,0.2615,0.8768,0.01
+bootstrap,200,0.1318,0.7965,0.4609,0.2837,0.8365,0.0064
+cvae,200,0.1313,0.3619,0.6587,0.3977,0.7013,1.1613

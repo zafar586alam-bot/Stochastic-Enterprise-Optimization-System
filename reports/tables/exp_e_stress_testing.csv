@@ -1,0 +1,26 @@
+regime,policy,expected_cost,cvar_95,worst_case_cost,fill_rate_pct,stockout_rate_pct
+Baseline_Test,Deterministic (DL),53626.36,90111.85,93757.1,91.7,99.0
+Baseline_Test,Stochastic_EV (DL),40197.58,73087.58,76595.84,94.81,87.0
+Baseline_Test,CVaR_95 (DL),27086.59,32059.64,34444.01,99.82,31.0
+Baseline_Test,Robust (Gamma=1.5),28905.71,49145.13,52094.5,97.84,51.5
+Baseline_Test,DRO (rho=0.15),34293.28,63073.76,66462.51,96.2,68.0
+Demand_Shock_+30%,Deterministic (DL),126057.62,174100.77,179142.46,81.29,100.0
+Demand_Shock_+30%,Stochastic_EV (DL),108870.17,156872.89,161863.41,84.53,100.0
+Demand_Shock_+30%,CVaR_95 (DL),54910.21,96298.31,100710.65,94.0,100.0
+Demand_Shock_+30%,Robust (Gamma=1.5),84230.81,132137.26,136940.78,89.16,100.0
+Demand_Shock_+30%,DRO (rho=0.15),98635.95,146565.9,151514.7,86.41,100.0
+Supplier_Disruption_35%,Deterministic (DL),53626.36,90111.85,93757.1,91.7,99.0
+Supplier_Disruption_35%,Stochastic_EV (DL),40197.58,73087.58,76595.84,94.81,87.0
+Supplier_Disruption_35%,CVaR_95 (DL),27086.59,32059.64,34444.01,99.82,31.0
+Supplier_Disruption_35%,Robust (Gamma=1.5),28905.71,49145.13,52094.5,97.84,51.5
+Supplier_Disruption_35%,DRO (rho=0.15),34293.28,63073.76,66462.51,96.2,68.0
+Transport_&_Price_Surge,Deterministic (DL),57050.04,93735.13,96902.58,91.7,99.0
+Transport_&_Price_Surge,Stochastic_EV (DL),43921.23,77065.4,79990.28,94.81,87.0
+Transport_&_Price_Surge,CVaR_95 (DL),31452.63,37462.74,39619.52,99.82,31.0
+Transport_&_Price_Surge,Robust (Gamma=1.5),33079.29,54023.35,56422.77,97.84,51.5
+Transport_&_Price_Surge,DRO (rho=0.15),38225.93,67382.16,70115.66,96.2,68.0
+Combined_Distribution_Shift,Deterministic (DL),108388.58,153476.77,157999.11,83.6,100.0
+Combined_Distribution_Shift,Stochastic_EV (DL),91387.91,136425.28,140857.32,87.05,100.0
+Combined_Distribution_Shift,CVaR_95 (DL),45603.38,77912.37,80921.66,95.91,92.5
+Combined_Distribution_Shift,Robust (Gamma=1.5),67846.52,112307.96,116383.82,91.81,99.0
+Combined_Distribution_Shift,DRO (rho=0.15),81361.2,126282.21,130611.21,89.05,100.0

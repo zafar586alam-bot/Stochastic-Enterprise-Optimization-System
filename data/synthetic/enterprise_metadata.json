@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "data_origin": "synthetic",
+  "n_products": 5,
+  "n_warehouses": 3,
+  "n_suppliers": 4,
+  "n_markets": 4,
+  "n_history_days": 365,
+  "total_budget": 180000.0,
+  "service_level_target": 0.95
+}

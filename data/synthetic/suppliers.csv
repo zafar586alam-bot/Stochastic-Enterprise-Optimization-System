@@ -1,0 +1,5 @@
+supplier_id,supplier_name,fixed_contract_cost,cost_multiplier,reliability_prob,lead_time_days,min_order_qty,max_capacity_units
+S1,Supplier_A,1563.05,1.12,0.97,6,64,3809
+S2,Supplier_B,2271.7,1.033,0.927,5,101,3883
+S3,Supplier_C,1899.44,0.947,0.883,5,106,2974
+S4,Supplier_D,2532.29,0.86,0.84,2,74,3996

@@ -1,0 +1,35 @@
+# Core Data Science & Mathematical Computing
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.12.0
+statsmodels>=0.14.0
+sympy>=1.12
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+
+# Machine Learning
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+
+# Deep Learning
+torch>=2.2.0
+
+# Mathematical Optimization (Open-Source Solvers)
+pyomo>=6.7.0
+highspy>=1.7.0
+pulp>=2.8.0
+cvxpy>=1.4.0
+
+# Application & Dashboard
+streamlit>=1.35.0
+
+# Configuration, Validation & Reproducibility
+pyyaml>=6.0.1
+pydantic>=2.6.0
+
+# Testing & Code Quality
+pytest>=8.0.0
+ruff>=0.4.0

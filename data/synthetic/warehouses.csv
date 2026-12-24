@@ -1,0 +1,4 @@
+warehouse_id,region,capacity_units,fixed_operating_cost,handling_cost_per_unit
+W1,Region_1,3091,1060.66,0.99
+W2,Region_2,2842,1096.37,0.93
+W3,Region_3,2313,1175.64,1.28

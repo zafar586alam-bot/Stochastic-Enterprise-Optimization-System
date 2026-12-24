@@ -1,0 +1,6 @@
+variant,is_feasible,oos_expected_cost,oos_cvar_95,oos_worst_case,oos_fill_rate_pct,oos_stockout_rate_pct
+Full_System (DL + Correlated + CVaR),True,27086.59,32059.64,34444.01,99.82,31.0
+Ablate_CVaR (DL + Correlated + EV),True,40197.58,73087.58,76595.84,94.81,87.0
+Ablate_Correlation (DL + Independent + CVaR),True,41329.53,74822.65,78358.41,94.34,90.0
+Ablate_DL_Forecast (ARIMA + Correlated + CVaR),True,27430.71,32406.58,34363.52,99.48,53.5
+Ablate_Stochastic (DL + Deterministic),True,53626.36,90111.85,93757.1,91.7,99.0
